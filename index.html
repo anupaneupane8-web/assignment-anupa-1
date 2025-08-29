@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar Styling */
+    .navbar {
+      transition: all 0.3s ease-in-out;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #fff !important;
+    }
+    .nav-link {
+      position: relative;
+      color: #ddd !important;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: #fff;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #fff !important;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+      animation: slideDown 1.5s ease;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+    }
+    .hero .btn {
+      font-size: 1.2rem;
+      padding: 12px 30px;
+      border-radius: 30px;
+      background: white;
+      color: #007bff;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .hero .btn:hover {
+      background: #ffdd57;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* About Section */
+    .about-card {
+      border: none;
+      border-radius: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .about-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Contact Section */
+    .contact-section a {
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .contact-section .btn {
+      padding: 12px 30px;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .contact-section .btn:hover {
+      background-color: #28a745;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">CET-138</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>CET 138 Full Stack Development</h1>
+    <p>Explore the world of Web Development – from HTML basics to Full Stack mastery!</p>
+    <p>Anupa Neupane || bi95sk</p>
+
+    <a href="html.html" class="btn btn-light btn-lg mt-3">🚀 Get Started</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="container my-5">
+    <h2 class="text-center text-primary mb-4">About This Website</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card about-card p-4">
+          <h4 class="text-primary">HTML</h4>
+          <p>The building block of every web page. Learn the structure of websites with ease.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card about-card p-4">
+          <h4 class="text-success">CSS</h4>
+          <p>Make your web pages beautiful and responsive with styles and layouts.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card about-card p-4">
+          <h4 class="text-warning">JavaScript</h4>
+          <p>Add life to your website by making it interactive and dynamic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container my-5 contact-section text-center">
+    <h2 class="text-success mb-3">Contact Me</h2>
+    <p>If you have any questions, feel free to reach out:</p>
+    <a href="mailto:anupa300@gmail.com" class="btn btn-outline-primary btn-lg">
+      📩 Email Me
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-3 mt-5">
+    &copy; 2025 Tech Showcase | Designed by <strong>Anupa Neupane</strong>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
